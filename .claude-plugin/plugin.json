@@ -1,7 +1,15 @@
 {
   "name": "release-flow",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Feature branches, squashed pull requests, full commit messages without attribution lines, and release-please in every repository.",
-  "author": { "name": "ItayKarp" },
-  "keywords": ["git", "pull-requests", "conventional-commits", "release-please", "versioning"]
+  "author": {
+    "name": "ItayKarp"
+  },
+  "keywords": [
+    "git",
+    "pull-requests",
+    "conventional-commits",
+    "release-please",
+    "versioning"
+  ]
 }

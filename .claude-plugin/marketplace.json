@@ -1,0 +1,12 @@
+{
+  "name": "release-flow",
+  "owner": { "name": "ItayKarp" },
+  "metadata": { "description": "A git workflow where pull requests make the releases." },
+  "plugins": [
+    {
+      "name": "release-flow",
+      "source": "./",
+      "description": "Feature branches, squashed pull requests, full commit messages without attribution lines, and release-please in every repository."
+    }
+  ]
+}
